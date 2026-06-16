@@ -1,0 +1,94 @@
+html {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f9;
+}
+
+body {
+  margin: 30px;
+}
+
+h1 {
+  text-align: center;
+  color: #1e3a8a;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+caption {
+  caption-side: bottom;
+  padding: 15px;
+  font-style: italic;
+  color: #555;
+}
+
+thead th {
+  background: linear-gradient(to right, #1e3a8a, #2563eb);
+  color: white;
+  padding: 14px;
+  font-size: 14px;
+}
+
+th,
+td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+}
+
+tbody tr:hover {
+  background-color: #e8f0ff;
+  transition: 0.3s;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+tbody tr:nth-child(odd) {
+  background-color: #ffffff;
+}
+
+/* Category headings */
+tbody th[colspan="10"] {
+  background-color: #374151;
+  color: white;
+  font-size: 16px;
+  text-align: left;
+  padding-left: 15px;
+}
+
+/* Special styling for Earth */
+td:nth-child(1):contains("Earth") {
+  font-weight: bold;
+}
+
+a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive table */
+@media screen and (max-width: 768px) {
+  table {
+    font-size: 12px;
+  }
+
+  th,
+  td {
+    padding: 8px;
+  }
+}
